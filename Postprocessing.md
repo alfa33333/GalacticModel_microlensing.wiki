@@ -7,7 +7,7 @@ Alternative, a postprocessing class is provided in the utils.py file which produ
 The basic use of the postprocessing class is as in the following example:
  
 ```
-import utils.py
+from utils import Postprocessing
 
 postprocessing = Postprocessing("./output/weighted_bulge_te", "./output/weighted_disk_te")
 postprocessing.full_postprocessing()
