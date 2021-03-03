@@ -11,3 +11,5 @@ To run the script:
 `python run_galmod.py bulge` or `python run_galmod.py disc`
 
 This will set the selected sampling population, and the produced results will correspond to that population.
+
+[Home](https://github.com/alfa33333/GalacticModel_microlensing/wiki)
